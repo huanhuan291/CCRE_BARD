@@ -111,7 +111,6 @@ Edit `data_dir` in `configs/datasets/synapse.yaml` (and the other dataset config
 ├── loss_function/              # Deep-supervision and boundary losses
 ├── models/
 │   └── CCRE_BARD_model.py      # CCRE-BARD model (module: models.CCRE_BARD_model)
-├── networks/                   # Comparison models used in the paper (reference only)
 ├── optimizers/                 # LR schedulers
 ├── runs/                       # Logs and checkpoints are written here
 ├── scripts/                    # Train / test / FLOPs scripts

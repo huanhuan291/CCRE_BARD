@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# WorkBuddy workspace data
+.workbuddy/
+
+# Training outputs
+runs/*
+!runs/.gitkeep
+evaluation/
+*.pt
+*.pth
+*.ckpt
+
+# Data
+data/

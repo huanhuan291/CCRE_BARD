@@ -7,7 +7,7 @@ Multi-organ segmentation of abdominal CT volumes remains difficult in three resp
 - **CCRE (cross-branch complementary recalibration encoder)** recalibrates global channel responses in the Mamba branch and local detail in the frequency branch, modelling global semantics and fine structure together.
 - **BARD (boundary-aware decoupled training–inference)** separates the two objectives. An auxiliary boundary head supervises training only and is discarded afterwards; a parameter-free anatomy-consistency step removes isolated components from the predicted mask at inference. This step is non-differentiable and sits outside optimisation, so training stays stable and the deployed network is unchanged.
 
-## Installation
+## Installation 
 
 The code was developed with **Python 3.10**, **CUDA 11.8** and **PyTorch 2.1.1**. Run the commands below in order.
 
